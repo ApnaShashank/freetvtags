@@ -130,23 +130,23 @@ export function HomePage({ navigate }) {
             )}
           </div>
 
-          {/* Two CTAs */}
-          <div className="mt-7 flex flex-wrap items-center justify-center gap-3.5">
+          {/* Two CTAs — always horizontal on mobile & desktop */}
+          <div className="mt-7 grid grid-cols-2 sm:flex sm:flex-wrap items-center justify-center gap-2.5 sm:gap-3.5 max-w-md sm:max-w-none mx-auto">
             <button
               type="button"
               onClick={() => navigate('/free-tools')}
-              className="ink-btn px-6 py-3.5 rounded-full bg-[#FFB800] text-[#0F172A] font-extrabold text-sm sm:text-base inline-flex items-center gap-2 cursor-pointer"
+              className="ink-btn px-3 sm:px-6 py-3 sm:py-3.5 rounded-full bg-[#FFB800] text-[#0F172A] font-extrabold text-xs sm:text-base inline-flex items-center justify-center gap-1.5 sm:gap-2 cursor-pointer whitespace-nowrap"
             >
               <span>Free Tools Dekho</span>
-              <ArrowRight className="w-4 h-4" />
+              <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
             </button>
             <button
               type="button"
               onClick={() => navigate('/earning')}
-              className="px-6 py-3.5 rounded-full border-2 border-[#FFF9EF] text-[#FFF9EF] font-extrabold text-sm sm:text-base hover:bg-[#FFF9EF] hover:text-[#0F172A] transition inline-flex items-center gap-2 cursor-pointer"
+              className="px-3 sm:px-6 py-3 sm:py-3.5 rounded-full border-2 border-[#FFF9EF] text-[#FFF9EF] font-extrabold text-xs sm:text-base hover:bg-[#FFF9EF] hover:text-[#0F172A] transition inline-flex items-center justify-center gap-1.5 sm:gap-2 cursor-pointer whitespace-nowrap"
             >
               <span>Earning Sites Dekho</span>
-              <ArrowRight className="w-4 h-4" />
+              <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
             </button>
           </div>
 
@@ -164,22 +164,24 @@ export function HomePage({ navigate }) {
       </section>
 
       {/* 2. TILTED YELLOW TICKER BAND */}
-      <div className="bg-[#FFB800] text-[#0F172A] border-y-2 border-[#0F172A] py-3 -rotate-1 scale-[1.02] overflow-hidden select-none">
-        <div className="animate-marquee flex items-center gap-6 font-extrabold text-xs sm:text-sm tracking-widest uppercase">
-          {[0, 1].map((dup) => (
-            <div key={dup} className="flex items-center gap-6 pr-6">
-              <span>AI TOOLS</span>
-              <TagLogoMark size={18} />
-              <span>EARNING SITES</span>
-              <TagLogoMark size={18} />
-              <span>FREE COURSES</span>
-              <TagLogoMark size={18} />
-              <span>RESUME TOOLS</span>
-              <TagLogoMark size={18} />
-              <span>NO FAKE CLAIMS</span>
-              <TagLogoMark size={18} />
-            </div>
-          ))}
+      <div className="overflow-hidden bg-[#FFF9EF]">
+        <div className="bg-[#FFB800] text-[#0F172A] border-y-2 border-[#0F172A] py-3 -rotate-1 scale-[1.02] overflow-hidden select-none">
+          <div className="animate-marquee flex items-center gap-6 font-extrabold text-xs sm:text-sm tracking-widest uppercase">
+            {[0, 1].map((dup) => (
+              <div key={dup} className="flex items-center gap-6 pr-6">
+                <span>AI TOOLS</span>
+                <TagLogoMark size={18} />
+                <span>EARNING SITES</span>
+                <TagLogoMark size={18} />
+                <span>FREE COURSES</span>
+                <TagLogoMark size={18} />
+                <span>RESUME TOOLS</span>
+                <TagLogoMark size={18} />
+                <span>NO FAKE CLAIMS</span>
+                <TagLogoMark size={18} />
+              </div>
+            ))}
+          </div>
         </div>
       </div>
 
