@@ -1,7 +1,8 @@
 export const SITE_CONFIG = {
   brandName: 'FreeTVTags',
   tagline: 'Verified Earning Websites + Free AI Tools. No fake claims.',
-  telegramUrl: 'https://t.me/freetvtags',
+  channelUrl: 'https://whatsapp.com/channel/0029Vb5sL50AzNbzJycvRg2p',
+  telegramUrl: 'https://whatsapp.com/channel/0029Vb5sL50AzNbzJycvRg2p',
   contactEmail: 'contact@freetvtags.in',
   founderName: 'Shashank Gupta',
   founderCity: 'Azamgarh',

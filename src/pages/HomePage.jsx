@@ -378,19 +378,19 @@ export function HomePage({ navigate }) {
       <section className="bg-[#FFB800] text-[#0F172A] py-14 px-4 border-t-2 border-[#0F172A]">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight">
-            Telegram par har naya tool sabse pehle
+            WhatsApp Channel par har naya tool sabse pehle
           </h2>
           <p className="text-sm sm:text-base font-bold text-[#0F172A]/85 mt-2">
             No spam, no fake double-money schemes — sirf verified earning updates &amp; free tools.
           </p>
           <a
-            href={SITE_CONFIG.telegramUrl}
+            href={SITE_CONFIG.channelUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="ink-btn mt-6 inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#0F172A] text-[#FFB800] font-extrabold text-sm sm:text-base"
           >
             <Send className="w-4 h-4" />
-            <span>Join FreeTVTags Telegram</span>
+            <span>Join FreeTVTags WhatsApp</span>
           </a>
         </div>
       </section>

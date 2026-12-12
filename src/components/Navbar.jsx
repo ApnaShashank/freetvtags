@@ -68,13 +68,13 @@ export function Navbar({ currentPath, navigate, onOpenSearch }) {
             </button>
 
             <a
-              href={SITE_CONFIG.telegramUrl}
+              href={SITE_CONFIG.channelUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#FFB800] text-[#0F172A] border-2 border-[#0F172A] shadow-[3px_3px_0_#FFF9EF] text-sm font-extrabold hover:translate-y-[-1px] transition"
             >
               <Send className="w-3.5 h-3.5" />
-              <span>Telegram Join</span>
+              <span>WhatsApp Join</span>
             </a>
 
             {/* Mobile menu toggle */}
@@ -108,13 +108,13 @@ export function Navbar({ currentPath, navigate, onOpenSearch }) {
               );
             })}
             <a
-              href={SITE_CONFIG.telegramUrl}
+              href={SITE_CONFIG.channelUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full mt-2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-full bg-[#FFB800] text-[#0F172A] font-extrabold text-sm"
             >
               <Send className="w-4 h-4" />
-              <span>Telegram Join</span>
+              <span>WhatsApp Join</span>
             </a>
           </div>
         )}
@@ -131,13 +131,13 @@ export function Navbar({ currentPath, navigate, onOpenSearch }) {
           <span>Search</span>
         </button>
         <a
-          href={SITE_CONFIG.telegramUrl}
+          href={SITE_CONFIG.channelUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="flex-1 inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-full bg-[#FFB800] text-[#0F172A] border-2 border-[#0F172A] text-sm font-extrabold"
         >
           <Send className="w-4 h-4" />
-          <span>Telegram Join</span>
+          <span>WhatsApp Join</span>
         </a>
       </div>
     </>

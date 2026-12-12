@@ -168,7 +168,7 @@ export function TrustPage({ page, navigate }) {
       title: 'Koi platform report karna hai ya feedback dena hai?',
       paragraphs: [
         `Agar aapko kisi listed website par koi naya issue dikha ho, ya koi naya genuine tool suggest karna ho, toh aap hume seedha email kar sakte hain: ${SITE_CONFIG.contactEmail}`,
-        `Fast updates aur community alerts ke liye Telegram channel join karein: ${SITE_CONFIG.telegramUrl}`,
+        `Fast updates aur community alerts ke liye WhatsApp Channel join karein: ${SITE_CONFIG.channelUrl}`,
       ],
     },
     disclaimer: {
