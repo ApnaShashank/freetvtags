@@ -1,9 +1,30 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free TV Tags — Design Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #0f172a;
+      --card: #1e293b;
+      --card-border: #334155;
+      --border: #334155;
+      --foreground: #f8fafc;
+      --muted-foreground: #94a3b8;
+      --primary: #3b82f6;
+      --primary-foreground: #ffffff;
+      --accent: #38bdf8;
+    }
+    body {
+      background: var(--background);
+      color: var(--foreground);
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+  </style>
 </head>
-<body class="bg-transparent text-[var(--foreground)] antialiased p-0 m-0">
+<body class="antialiased p-4 max-w-xl mx-auto">
   <div class="py-2 space-y-3 min-w-0">
     <!-- Compact Toggle Row -->
     <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-[var(--card-border)] text-xs">
